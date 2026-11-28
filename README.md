@@ -1,4 +1,4 @@
-# OIBSIP Web Development Task – To-Do List Web App
+#Web Development Task – To-Do List Web App
 
 ## 🔹 Objective
 To design and develop a simple and user-friendly To-Do List web application that allows users to manage daily tasks efficiently.
